@@ -1,0 +1,136 @@
+/* Core Design Tokens & System Variables */
+:root {
+  /* Warm, Friendly Light Theme (Default) - Sun-readable & approachable */
+  --bg-main: #f9f9f6; /* Soft cream/beige backdrop */
+  --bg-surface: #ffffff; /* Crisp white for cards */
+  --bg-surface-elevated: #f2f3ec; /* Soft contrast background */
+  --bg-glass: rgba(255, 255, 255, 0.85);
+  --border-glass: rgba(0, 0, 0, 0.08);
+  --border-light: rgba(0, 0, 0, 0.15);
+
+  /* Fresh Combination Colors (Lively Leaf Green & Sky Blue) */
+  --primary: #10b981; /* Lively Leaf Green */
+  --primary-glow: rgba(16, 185, 129, 0.08);
+  --secondary: #0ea5e9; /* Fresh Sky Blue */
+  --secondary-glow: rgba(14, 165, 233, 0.08);
+  --accent-gradient: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+  --accent-gradient-hover: linear-gradient(135deg, #059669 0%, #0284c7 100%);
+
+  /* Semantic Colors */
+  --success: #2e7d32; /* Forest Green */
+  --success-glow: rgba(46, 125, 50, 0.08);
+  --warning: #d97706; /* Amber Gold */
+  --warning-glow: rgba(217, 119, 6, 0.08);
+  --danger: #c2410c; /* Deep Rust / Terracotta (friendly risk color instead of neon red) */
+  --danger-glow: rgba(194, 65, 12, 0.08);
+  --info: #0284c7; /* Sky Blue */
+
+  /* Text Colors (High contrast for outdoor reading) */
+  --text-primary: #1e293b; /* Deep slate */
+  --text-secondary: #475569; /* Medium slate */
+  --text-muted: #64748b;
+  --text-on-accent: #ffffff;
+
+  /* Typography */
+  --font-family: 'Outfit', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Layout & Spacing */
+  --max-width: 1280px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-medium: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Shadows & Glows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.04), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
+  --shadow-glow: 0 0 30px rgba(46, 125, 50, 0.15);
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.05);
+}
+
+/* Beautiful Organic Dark Theme Override */
+body.dark-theme {
+  --bg-main: #0b130e; /* Deep green-slate background */
+  --bg-surface: #121e16; /* Deep organic green-black for cards */
+  --bg-surface-elevated: #1a2a1f;
+  --bg-glass: rgba(18, 30, 22, 0.85);
+  --border-glass: rgba(255, 255, 255, 0.08);
+  --border-light: rgba(255, 255, 255, 0.15);
+
+  --primary: #4caf50; /* Vibrant Leaf Green */
+  --primary-glow: rgba(76, 175, 80, 0.15);
+  --secondary: #ffb300; /* Warm Sun Amber */
+  --secondary-glow: rgba(255, 179, 0, 0.15);
+  --accent-gradient: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+  --accent-gradient-hover: linear-gradient(135deg, #388e3c 0%, #ff8f00 100%);
+
+  --success: #4caf50;
+  --success-glow: rgba(76, 175, 80, 0.15);
+  --warning: #ffb300;
+  --warning-glow: rgba(255, 179, 0, 0.15);
+  --danger: #f4511e; /* Terracotta Orange-Red */
+  --danger-glow: rgba(244, 81, 30, 0.15);
+  --info: #29b6f6;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-on-accent: #050b07;
+
+  --shadow-glow: 0 0 30px rgba(76, 175, 80, 0.2);
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+}
+
+/* Base Reset & Dynamic Theme Configurations */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow-x: hidden;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  position: relative;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+/* Background Glow Effects - using theme variables directly */
+body::before {
+  content: '';
+  position: absolute;
+  top: -10%;
+  left: 20%;
+  width: 50vw;
+  height: 50vw;
+  background: radial-gradient(circle, var(--primary-glow) 0%, transparent 70%);
+  z-index: -1;
+  pointer-events: none;
+}
+
+body::after {
+  content: '';
+  position: absolute;
+  bottom: 20%;
+  right: 10%;
+  width: 40vw;
+  height: 40vw;
+  background: radial-gradient(circle, var(--secondary-glow) 0%, transparent 70%);
+  z-index: -1;
+  pointer-events: none;
+}

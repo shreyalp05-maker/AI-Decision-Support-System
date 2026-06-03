@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create your free DecideEasy AI account. Save and manage your crop, equipment, and farm decision guides.">
+  <title>Sign Up | DecideEasy AI</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="auth-container">
+    
+    <!-- 1. LEFT PANEL: Showcase Carousel -->
+    <div class="auth-showcase-panel">
+      
+      <!-- Brand Logo -->
+      <div class="auth-showcase-header">
+        <a href="index.html" class="logo" style="text-decoration: none;">
+          <svg viewBox="0 0 24 24" width="24" height="24">
+            <path d="M12 2L2 22h20L12 2zm0 3.99L18.66 18.5H5.34L12 5.99zM11 16h2v2h-2zm0-6h2v4h-2z" fill="url(#green-gold)"/>
+            <defs>
+              <linearGradient id="green-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="var(--primary)"/>
+                <stop offset="100%" stop-color="var(--secondary)"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span style="font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: var(--text-primary);">Decide<span style="color:var(--secondary);">Easy</span></span>
+        </a>
+      </div>
+
+      <!-- Testimonial Slider Content -->
+      <div class="auth-slider-container">
+        <div class="auth-slider">
+          
+          <!-- Slide 1: Easy Decisions -->
+          <div class="auth-slide active" data-slide="1">
+            <span class="slide-badge" style="background: var(--primary-glow); color: var(--primary);">Simple Setup</span>
+            <h2>Easy Decision Guides</h2>
+            <p>Compare winter crops, equipment purchases, or distribution channels. DecideEasy organizes what matters most to your farm automatically.</p>
+          </div>
+
+          <!-- Slide 2: Memory Storage -->
+          <div class="auth-slide" data-slide="2">
+            <span class="slide-badge" style="background: var(--primary-glow); color: var(--primary);">Smart Memory</span>
+            <h2>Saved Decision Vault</h2>
+            <p>Access your past decisions, historical local crop rates, and personal notes securely in one simplified, readable dashboard.</p>
+          </div>
+
+          <!-- Slide 3: Live Market Context -->
+          <div class="auth-slide" data-slide="3">
+            <span class="slide-badge" style="background: var(--primary-glow); color: var(--primary);">Live Updates</span>
+            <h2>Real-Time Market Checks</h2>
+            <p>Checks local regional crop wholesale rates, weather alerts, and general agricultural news to ensure your choices match today's real conditions.</p>
+          </div>
+
+        </div>
+
+        <!-- Slide Indicators -->
+        <div class="auth-slider-indicators">
+          <span class="indicator-dot active" data-slide-target="1"></span>
+          <span class="indicator-dot" data-slide-target="2"></span>
+          <span class="indicator-dot" data-slide-target="3"></span>
+        </div>
+      </div>
+
+      <!-- Footer Disclaimer -->
+      <div class="auth-showcase-footer" style="color: var(--text-muted);">
+        &copy; 2026 DecideEasy AI. Simple Decision Co-Pilot. <br>
+        <span style="font-size: 11px;">Smart suggestions to help you make decisions, not to replace your experience.</span>
+      </div>
+
+    </div>
+
+    <!-- 2. RIGHT PANEL: Authentication Form Pane -->
+    <div class="auth-form-panel">
+      
+      <!-- Back to Home Floating Icon Link -->
+      <a href="index.html" style="position: absolute; top: 32px; right: 32px; display: flex; align-items: center; gap: 8px; color: var(--text-secondary); text-decoration: none; font-size: 14px; font-weight: 500; transition: color var(--transition-fast);" onmouseover="this.style.color='var(--text-primary)'" onmouseout="this.style.color='var(--text-secondary)'">
+        <svg viewBox="0 0 24 24" style="width: 18px; height: 18px; fill: currentColor;"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+        Back to Home
+      </a>
+
+      <!-- Auth Wrapper Card -->
+      <div class="auth-card-wrapper">
+        <div class="glass-panel auth-form-card" style="background: var(--bg-surface);">
+          
+          <h1 class="auth-form-title" style="color: var(--text-primary);">Create Account</h1>
+          <p class="auth-form-subtitle" style="color: var(--text-secondary);">Sign up for a free account to save and track your decisions. Or <a href="login.html" style="color: var(--primary); font-weight: 600;">sign in to existing account</a>.</p>
+
+          <!-- Sign Up Form -->
+          <form id="signup-form" class="auth-form" novalidate>
+            
+            <!-- Full Name Input -->
+            <div class="form-group" id="group-name">
+              <label for="name" style="color: var(--text-secondary);">Full Name</label>
+              <div class="form-input-wrapper" style="background: var(--bg-surface-elevated); border: 1px solid var(--border-glass);">
+                <svg viewBox="0 0 24 24" style="fill: var(--text-muted);"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                <input type="text" id="name" class="auth-form-input" placeholder="Sarah Connor" style="color: var(--text-primary);" required>
+              </div>
+              <div class="validation-error-msg" id="error-name" style="display: none; color: var(--danger);"></div>
+            </div>
+
+            <!-- Email Input -->
+            <div class="form-group" id="group-email">
+              <label for="email" style="color: var(--text-secondary);">Email Address</label>
+              <div class="form-input-wrapper" style="background: var(--bg-surface-elevated); border: 1px solid var(--border-glass);">
+                <svg viewBox="0 0 24 24" style="fill: var(--text-muted);"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                <input type="email" id="email" class="auth-form-input" placeholder="sarah@example.com" style="color: var(--text-primary);" required>
+              </div>
+              <div class="validation-error-msg" id="error-email" style="display: none; color: var(--danger);"></div>
+            </div>
+
+            <!-- Password Input with Strength Checker -->
+            <div class="form-group" id="group-password">
+              <label for="password" style="color: var(--text-secondary);">Password</label>
+              <div class="form-input-wrapper" style="background: var(--bg-surface-elevated); border: 1px solid var(--border-glass);">
+                <svg viewBox="0 0 24 24" style="fill: var(--text-muted);"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+                <input type="password" id="password" class="auth-form-input" placeholder="At least 8 characters" style="color: var(--text-primary);" required>
+                <button type="button" class="password-toggle-btn" id="password-toggle" tabindex="-1">
+                  <svg viewBox="0 0 24 24" width="18" height="18" id="eye-icon" style="fill: var(--text-muted);"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>
+                </button>
+              </div>
+              <div class="validation-error-msg" id="error-password" style="display: none; color: var(--danger);"></div>
+            </div>
+
+            <!-- Password Strength Indicator Meter -->
+            <div class="password-strength-wrapper" id="strength-container" style="display: none;">
+              <div class="strength-bar-grid" id="strength-bar">
+                <div class="strength-bar-segment"></div>
+                <div class="strength-bar-segment"></div>
+                <div class="strength-bar-segment"></div>
+                <div class="strength-bar-segment"></div>
+              </div>
+              <div class="password-strength-label" style="color: var(--text-secondary);">Password Strength: <span id="strength-label">Too Short</span></div>
+            </div>
+
+            <!-- Agree To Terms Box -->
+            <div class="form-group" id="group-terms">
+              <label class="checkbox-label" style="align-items: flex-start; color: var(--text-secondary);">
+                <input type="checkbox" id="terms-agree" required>
+                <span class="custom-checkbox" style="margin-top: 2px;">
+                  <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                </span>
+                <span style="font-size: 13px; line-height: 1.4; color: var(--text-secondary);">
+                  I consent to the <a href="#" style="color:var(--primary); text-decoration:none; font-weight:600;">Terms of Service</a> and <a href="#" style="color:var(--primary); text-decoration:none; font-weight:600;">Privacy Policy</a>.
+                </span>
+              </label>
+              <div class="validation-error-msg" id="error-terms" style="display: none; color: var(--danger);"></div>
+            </div>
+
+            <!-- Submit signup button -->
+            <button type="submit" class="btn btn-primary btn-icon" style="width: 100%; padding: 12px; margin-top: 10px;">
+              Create Account
+              <svg viewBox="0 0 24 24" style="width: 16px; height: 16px;"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+            </button>
+
+          </form>
+
+          <!-- OAuth Split Divider -->
+          <div class="auth-divider" style="color: var(--text-muted);">Or Sign Up With</div>
+
+          <!-- OAuth Social Login Grid -->
+          <div class="social-auth-grid">
+            <button class="social-btn" id="google-login-btn" style="color: var(--text-primary); border: 1px solid var(--border-glass); background: var(--bg-surface-elevated);">
+              <svg viewBox="0 0 24 24">
+                <path fill="#EA4335" d="M12.24 10.285V14.4h6.887c-.648 2.41-2.519 4.093-5.267 4.093-3.559 0-6.44-2.881-6.44-6.44s2.881-6.44 6.44-6.44c1.633 0 3.126.611 4.274 1.62l3.056-3.056C19.348 2.502 15.99.98 12.24.98 6.054.98 1.04 5.994 1.04 12.18s5.014 11.2 11.2 11.2c6.458 0 11.145-4.542 11.145-11.2 0-.75-.067-1.313-.189-1.895H12.24z"/>
+              </svg>
+              Google
+            </button>
+            <button class="social-btn" id="linkedin-login-btn" style="color: var(--text-primary); border: 1px solid var(--border-glass); background: var(--bg-surface-elevated);">
+              <svg viewBox="0 0 24 24">
+                <path fill="#0A66C2" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+              LinkedIn
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 3. SIMULATED LOADING REDIRECT OVERLAY -->
+    <div class="auth-loading-overlay" id="loading-overlay" style="background: var(--bg-main);">
+      <div class="loading-ring" style="border-top-color: var(--primary);"></div>
+      <div class="loading-text" id="loading-text" style="color: var(--text-primary);">Creating your account...</div>
+      <div class="loading-sub" id="loading-sub" style="color: var(--text-secondary);">Setting up your personal decision vault</div>
+    </div>
+
+  </div>
+
+  <!-- Javascript -->
+  <script src="js/app.js"></script>
+</body>
+</html>

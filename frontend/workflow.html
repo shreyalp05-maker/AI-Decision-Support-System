@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How It Works - DecideEasy AI</title>
+  <meta name="description" content="Learn how DecideEasy AI helps farmers, small businesses, and families make clear, confident choices in 5 simple steps.">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="glass-panel" id="main-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2L2 22h20L12 2zm0 3.99L18.66 18.5H5.34L12 5.99zM11 16h2v2h-2zm0-6h2v4h-2z" />
+          </svg>
+        </div>
+        <span>Decide<span class="text-gradient">Easy</span></span>
+      </a>
+      
+      <nav id="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="workflow.html">How It Works</a></li>
+          <li><a href="frameworks.html">Decision Guides</a></li>
+          <li><a href="compare.html">Why DecideEasy</a></li>
+          <li><a href="dashboard.html">My Dashboard</a></li>
+          <li><a href="pricing.html">Plans</a></li>
+        </ul>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg></button>
+        <a href="login.html" class="btn btn-secondary" id="login-nav-btn">Log In</a>
+        <a href="signup.html" class="btn btn-primary" id="signup-nav-btn">Sign Up</a>
+      </div>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- Core System Workflow (5-Step Journey) -->
+  <section id="workflow" style="padding: 80px 0; min-height: calc(100vh - 80px - 340px);">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 50px;">
+        <span class="section-tag">How It Works</span>
+        <h2 class="section-title" style="color: var(--text-primary);">Simple 5-Step Decision Process</h2>
+        <p class="section-desc" style="margin: 0 auto; color: var(--text-secondary);">We make it easy to go from a difficult choice to a clear, confidence-boosting guide.</p>
+      </div>
+
+      <div class="workflow-grid" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-bottom: 60px;">
+        <!-- Step 1 -->
+        <div class="step-card glass-panel" style="background: var(--bg-surface);">
+          <div class="step-num">01</div>
+          <div class="step-icon" style="background: var(--primary-glow); color: var(--primary);">
+            <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+          </div>
+          <h3 style="color: var(--text-primary);">Easy Setup</h3>
+          <p style="color: var(--text-secondary);">Create a free account in seconds with your name and email to save your decision history.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-card glass-panel" style="background: var(--bg-surface);">
+          <div class="step-num">02</div>
+          <div class="step-icon" style="background: var(--secondary-glow); color: var(--secondary);">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+          </div>
+          <h3 style="color: var(--text-primary);">Describe Choice</h3>
+          <p style="color: var(--text-secondary);">Type in what you are choosing between (e.g. crop varieties, tractors, or solar pumps) in simple words.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step-card glass-panel" style="background: var(--bg-surface);">
+          <div class="step-num">03</div>
+          <div class="step-icon" style="background: var(--primary-glow); color: var(--primary);">
+            <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
+          </div>
+          <h3 style="color: var(--text-primary);">Answer Questions</h3>
+          <p style="color: var(--text-secondary);">The AI asks 3 or 4 simple questions (like budget and water availability) to understand your situation.</p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="step-card glass-panel" style="background: var(--bg-surface);">
+          <div class="step-num">04</div>
+          <div class="step-icon" style="background: var(--secondary-glow); color: var(--secondary);">
+            <svg viewBox="0 0 24 24"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 9H9V9h10v2zm-4 4H9v-2h6v2zm4-8H9V5h10v2z"/></svg>
+          </div>
+          <h3 style="color: var(--text-primary);">Smart Checks</h3>
+          <p style="color: var(--text-secondary);">The AI automatically checks local crop market rates, news, and regional weather details.</p>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="step-card glass-panel" style="background: var(--bg-surface);">
+          <div class="step-num">05</div>
+          <div class="step-icon" style="background: var(--primary-glow); color: var(--primary);">
+            <svg viewBox="0 0 24 24"><path d="M19 12v7H5v-7H3v7c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-7h-2zm-6 .67l2.59-2.58L17 11.5l-5 5-5-5 1.41-1.41L11 12.67V3h2v9.67z"/></svg>
+          </div>
+          <h3 style="color: var(--text-primary);">Get Simple Guide</h3>
+          <p style="color: var(--text-secondary);">Get a clean recommendation showing the best option, pros & cons, and risks to keep you safe.</p>
+        </div>
+      </div>
+
+      <div style="text-align: center;">
+        <a href="index.html#demo" class="btn btn-primary btn-icon">
+          <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          Try the Simulator Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 2L2 22h20L12 2zm0 3.99L18.66 18.5H5.34L12 5.99zM11 16h2v2h-2zm0-6h2v4h-2z" />
+              </svg>
+            </div>
+            <span>Decide<span class="text-gradient">Easy</span></span>
+          </a>
+          <p style="color: var(--text-secondary);">Helping family farms, small business owners, and households make smart, confident choices every day.</p>
+        </div>
+        
+        <div class="footer-col">
+          <h4 style="color: var(--text-primary);">Product</h4>
+          <ul>
+            <li><a href="index.html#demo" style="color: var(--text-secondary);">Interactive Demo</a></li>
+            <li><a href="frameworks.html" style="color: var(--text-secondary);">Decision Guides</a></li>
+            <li><a href="pricing.html" style="color: var(--text-secondary);">Pricing Plans</a></li>
+            <li><a href="#" style="color: var(--text-secondary);">Safe Data Storage</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 style="color: var(--text-primary);">Farming Resources</h4>
+          <ul>
+            <li><a href="#" style="color: var(--text-secondary);">Farming Success Stories</a></li>
+            <li><a href="#" style="color: var(--text-secondary);">Local Market News</a></li>
+            <li><a href="#" style="color: var(--text-secondary);">Weather Warnings</a></li>
+            <li><a href="#" style="color: var(--text-secondary);">Help & Tutorials</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 style="color: var(--text-primary);">Privacy & Legal</h4>
+          <ul>
+            <li><a href="#" style="color: var(--text-secondary);">Privacy Agreement</a></li>
+            <li><a href="#" style="color: var(--text-secondary);">Terms of Use</a></li>
+            <li><a href="#" style="color: var(--text-secondary);">Your Data Safety</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p style="color: var(--text-muted);">&copy; 2026 DecideEasy AI. All rights reserved.</p>
+        
+        <div class="disclaimer-banner" style="background: var(--bg-surface-elevated); border: 1px solid var(--border-glass); padding: 8px 12px; border-radius: var(--radius-sm);">
+          <svg viewBox="0 0 24 24" style="fill: var(--text-secondary); width:16px; height:16px;"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg>
+          <span style="color: var(--text-secondary);">Disclaimer: Smart suggestions to help you make informed decisions, not to replace your own hard-earned experience.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/app.js"></script>
+</body>
+</html>

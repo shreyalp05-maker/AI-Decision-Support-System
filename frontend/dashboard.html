@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Saved Choices - DecideEasy AI</title>
+  <meta name="description" content="View your saved agricultural and household choices, track historical decision ratings, and manage your personalized AI learning memory.">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="glass-panel" id="main-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2L2 22h20L12 2zm0 3.99L18.66 18.5H5.34L12 5.99zM11 16h2v2h-2zm0-6h2v4h-2z" />
+          </svg>
+        </div>
+        <span>Decide<span class="text-gradient">Easy</span></span>
+      </a>
+      
+      <nav id="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="workflow.html">How It Works</a></li>
+          <li><a href="frameworks.html">Decision Guides</a></li>
+          <li><a href="compare.html">Why DecideEasy</a></li>
+          <li><a href="dashboard.html">My Dashboard</a></li>
+          <li><a href="pricing.html">Plans</a></li>
+        </ul>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg></button>
+        <a href="login.html" class="btn btn-secondary" id="login-nav-btn">Log In</a>
+        <a href="signup.html" class="btn btn-primary" id="signup-nav-btn">Sign Up</a>
+      </div>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- Personal Memory & Dashboard Preview Section -->
+  <section id="dashboard" style="padding: 80px 0; min-height: calc(100vh - 80px - 340px);">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 50px;">
+        <span class="section-tag">Your Decisions</span>
+        <h2 class="section-title" style="color: var(--text-primary);">Your Saved Choices Control Center</h2>
+        <p class="section-desc" style="margin: 0 auto; color: var(--text-secondary);">See how your past choices are stored in one simple workspace, helping the AI learn your preferences.</p>
+      </div>
+
+      <div class="dashboard-preview" style="margin-bottom: 50px;">
+        <div class="db-stats">
+          <div class="glass-panel" style="padding: 24px; background: var(--bg-surface);">
+            <div style="font-size: 14px; color: var(--text-secondary); font-weight: 600;">Workspace Overview</div>
+            <div class="db-metric-grid" style="margin-top: 20px;">
+              <div class="metric-card">
+                <span style="font-size: 11px; color: var(--text-muted); font-weight: 700;">TOTAL GUIDES</span>
+                <div class="metric-num cyan" style="font-size: 24px; color: var(--primary);">42</div>
+              </div>
+              <div class="metric-card">
+                <span style="font-size: 11px; color: var(--text-muted); font-weight: 700;">CHOICES RESOLVED</span>
+                <div class="metric-num indigo" style="font-size: 24px; color: var(--secondary);">86%</div>
+              </div>
+            </div>
+            
+            <div style="margin-top: 24px;">
+              <div style="display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 6px; color: var(--text-secondary);">
+                <span>Monthly Decision Limit (Free Plan)</span>
+                <span style="font-weight: 600; color: var(--text-primary);">18 / Unlimited</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill cyan" style="background: var(--primary); width: 45%;"></div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="glass-panel" style="padding: 24px; background: var(--bg-surface);">
+            <div style="font-size: 14px; color: var(--text-secondary); font-weight: 600; margin-bottom: 12px;">Saved Knowledge Chunks</div>
+            <p style="font-size: 13px; color: var(--text-secondary); line-height: 1.5;">Your database holds <strong>158 items</strong> of past decisions and preferences. Your past choices help the AI give more tailored advice over time.</p>
+          </div>
+        </div>
+
+        <div class="glass-panel" style="display: flex; flex-direction: column; background: var(--bg-surface);">
+          <div class="db-panel-header">
+            <span class="db-panel-title" style="color: var(--text-primary);">Recent Decision Logs</span>
+            <button class="btn btn-secondary" style="padding: 6px 12px; font-size: 12px;">View All Logs</button>
+          </div>
+          <div class="history-list">
+            <!-- Item 1 -->
+            <div class="history-item">
+              <div class="history-meta">
+                <span class="history-title" style="color: var(--text-primary);">Winter Crop: Wheat vs. Mustard</span>
+                <div class="history-sub">
+                  <span class="status-badge badge-active" style="padding: 2px 8px; font-size: 9px;">Resolved</span>
+                  <span style="color: var(--text-muted);">Class: Agriculture</span>
+                  <span style="color: var(--text-muted);">2 weeks ago</span>
+                </div>
+              </div>
+              <div class="history-stats-pill">
+                <div style="text-align: right;">
+                  <div class="confidence-lbl" style="color: var(--success); font-weight: 700;">85% Match</div>
+                  <span style="font-size: 11px; color: var(--text-muted);">Pros & Cons Guide</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Item 2 -->
+            <div class="history-item">
+              <div class="history-meta">
+                <span class="history-title" style="color: var(--text-primary);">Tractor Choice: Rent vs. Loan</span>
+                <div class="history-sub">
+                  <span class="status-badge badge-warning" style="padding: 2px 8px; font-size: 9px;">Active</span>
+                  <span style="color: var(--text-muted);">Class: Financial</span>
+                  <span style="color: var(--text-muted);">3 days ago</span>
+                </div>
+              </div>
+              <div class="history-stats-pill">
+                <div style="text-align: right;">
+                  <div class="confidence-lbl" style="color: var(--primary); font-weight: 700;">72% Conf</div>
+                  <span style="font-size: 11px; color: var(--text-muted);">SWOT Guide</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="history-item">
+              <div class="history-meta">
+                <span class="history-title" style="color: var(--text-primary);">Irrigation Water Pump Setup</span>
+                <div class="history-sub">
+                  <span class="status-badge badge-danger" style="padding: 2px 8px; font-size: 9px; background: var(--danger-glow); color: var(--danger);">Review Needed</span>
+                  <span style="color: var(--text-muted);">Class: Energy</span>
+                  <span style="color: var(--text-muted);">1 month ago</span>
+                </div>
+              </div>
+              <div class="history-stats-pill">
+                <div style="text-align: right;">
+                  <div class="confidence-lbl" style="color: var(--danger); font-weight: 700;">64% Conf</div>
+                  <span style="font-size: 11px; color: var(--text-muted);">Time horizon Test</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center;">
+        <a href="login.html" class="btn btn-primary btn-icon">
+          <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+          Go to Dashboard Login
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 2L2 22h20L12 2zm0 3.99L18.66 18.5H5.34L12 5.99zM11 16h2v2h-2zm0-6h2v4h-2z" />
+              </svg>
+            </div>
+            <span>Decide<span class="text-gradient">Easy</span></span>
+          </a>
+          <p style="color: var(--text-secondary);">Helping family farms, small business owners, and households make smart, confident choices every day.</p>
+        </div>
+        
+        <div class="footer-col">
+          <h4 style="color: var(--text-primary);">Product</h4>
+          <ul>
+            <li><a href="index.html#demo" style="color: var(--text-secondary);">Interactive Demo</a></li>
+            <li><a href="frameworks.html" style="color: var(--text-secondary);">Decision Guides</a></li>
+            <li><a href="pricing.html" style="color: var(--text-secondary);">Pricing Plans</a></li>
+            <li><a href="#" style="color: var(--text-secondary);">Safe Data Storage</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 style="color: var(--text-primary);">Farming Resources</h4>
+          <ul>
+            <li><a href="#" style="color: var(--text-secondary);">Farming Success Stories</a></li>
+            <li><a href="#" style="color: var(--text-secondary);">Local Market News</a></li>
+            <li><a href="#" style="color: var(--text-secondary);">Weather Warnings</a></li>
+            <li><a href="#" style="color: var(--text-secondary);">Help & Tutorials</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 style="color: var(--text-primary);">Privacy & Legal</h4>
+          <ul>
+            <li><a href="#" style="color: var(--text-secondary);">Privacy Agreement</a></li>
+            <li><a href="#" style="color: var(--text-secondary);">Terms of Use</a></li>
+            <li><a href="#" style="color: var(--text-secondary);">Your Data Safety</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p style="color: var(--text-muted);">&copy; 2026 DecideEasy AI. All rights reserved.</p>
+        
+        <div class="disclaimer-banner" style="background: var(--bg-surface-elevated); border: 1px solid var(--border-glass); padding: 8px 12px; border-radius: var(--radius-sm);">
+          <svg viewBox="0 0 24 24" style="fill: var(--text-secondary); width:16px; height:16px;"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg>
+          <span style="color: var(--text-secondary);">Disclaimer: Smart suggestions to help you make informed decisions, not to replace your own hard-earned experience.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/app.js"></script>
+</body>
+</html>
